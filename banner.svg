@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="324" viewBox="0 0 1280 324" role="img" aria-labelledby="title desc">
+  <title id="title">Kelvin Herdian | DevOps Engineer</title>
+  <desc id="desc">Three stacks of blue servers connected by cyan network paths on a dark navy background.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".4">
+      <stop stop-color="#070f25"/><stop offset=".55" stop-color="#0b1b3a"/><stop offset="1" stop-color="#0a1633"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#2148a2" stop-opacity=".75"/><stop offset="1" stop-color="#152e69" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2=".8">
+      <stop stop-color="#4276d3"/><stop offset="1" stop-color="#1a326c"/>
+    </linearGradient>
+    <linearGradient id="front" x2="1" y2=".3">
+      <stop stop-color="#173d85"/><stop offset="1" stop-color="#102450"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2="0">
+      <stop stop-color="#254a92"/><stop offset="1" stop-color="#476ccc"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#3472cf"/><stop offset=".5" stop-color="#71f5ff"/><stop offset="1" stop-color="#427be8"/>
+    </linearGradient>
+    <pattern id="mesh" width="92" height="46" patternUnits="userSpaceOnUse">
+      <path d="M0 0L92 46M0 46L92 0" fill="none" stroke="#81abff" stroke-opacity=".11"/>
+      <circle cx="46" cy="23" r="1.5" fill="#8cbdff" opacity=".34"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="324" rx="22"/></clipPath>
+    <g id="node">
+      <circle r="10" fill="#44e6ff" fill-opacity=".12"/>
+      <circle r="4.5" fill="#0c2347" stroke="#5edbea" stroke-width="1.6"/>
+      <circle r="2" fill="#b4fbff"/>
+    </g>
+    <g id="rack" stroke-linejoin="round">
+      <path d="M-96 0L0 48L96 0V29L0 77L-96 29Z" fill="#06122b" stroke="#0b1f4d"/>
+      <path d="M-96 0L0 48V73L-96 25Z" fill="url(#front)" stroke="#5088e5"/>
+      <path d="M0 48L96 0V25L0 73Z" fill="#0b193a" stroke="url(#edge)"/>
+      <path d="M-96 0L0 -48L96 0L0 48Z" fill="url(#top)" stroke="#91baff" stroke-width="1.6"/>
+      <path d="M-85 0L0 -42L85 0L0 42Z" stroke="#83b2ff" stroke-opacity=".48" fill="none"/>
+      <path d="M-82 19L-36 42" stroke="#061936" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-82 19L-53 33.5" stroke="#59f2f5" stroke-width="2.6" stroke-linecap="round"/>
+      <g fill="#9dfaff"><circle cx="-22" cy="49" r="2.4"/><circle cx="-14" cy="53" r="2.4"/></g>
+      <path d="M16 51v9m6 -12v9m6 -12v9m6 -12v9m6 -12v9m6 -12v9m6 -12v9m6 -12v9m6 -12v9m6 -12v9m6 -12v9" stroke="#4262a2" stroke-width="2.5"/>
+    </g>
+    <g id="lid" fill="none" stroke-linecap="round">
+      <path d="M-36 0L0 -18L36 0L0 18Z" stroke="#8ad4ff" stroke-width="2"/>
+      <path d="M-21 0L0 -10.5L21 0L0 10.5Z" fill="#72ebff" fill-opacity=".88"/>
+    </g>
+    <g id="satellite">
+      <use xlink:href="#rack" y="32"/><use xlink:href="#rack"/><use xlink:href="#lid"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="324" fill="url(#night)"/>
+    <ellipse cx="970" cy="162" rx="420" ry="300" fill="url(#glow)"/>
+    <path d="M566 0H1280V324H566L734 240L576 161L730 82Z" fill="url(#mesh)"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M621 84L763 155M680 70L846 153M792 -5L970 84L1150 -6M1300 58L1102 157M1278 242L1158 302L1078 262L934 334M607 270L782 182" stroke="#3459a2" stroke-width="1.5"/>
+      <path d="M606 210L708 261L836 197L950 254L1066 196L1196 261L1308 205M753 198L950 99L1149 198M950 190V254L812 323M950 254L1096 327" stroke="#1f5799" stroke-width="8" opacity=".52"/>
+      <path d="M606 210L708 261L836 197L950 254L1066 196L1196 261L1308 205M753 198L950 99L1149 198M950 190V254L812 323M950 254L1096 327" stroke="url(#signal)" stroke-width="2.5"/>
+      <path d="M755 190L874 249L736 318M1148 185L1020 249L1154 316" stroke="#577fe0" stroke-width="1.7"/>
+    </g>
+    <use xlink:href="#node" x="606" y="210"/><use xlink:href="#node" x="708" y="261"/>
+    <use xlink:href="#node" x="950" y="254"/><use xlink:href="#node" x="1196" y="261"/>
+    <use xlink:href="#node" x="680" y="70"/><use xlink:href="#node" x="1220" y="98"/>
+    <g transform="translate(950 84)">
+      <use xlink:href="#rack" y="64"/><use xlink:href="#rack" y="32"/>
+      <use xlink:href="#rack"/><use xlink:href="#lid"/>
+    </g>
+    <use xlink:href="#satellite" transform="translate(755 154) scale(.74)"/>
+    <use xlink:href="#satellite" transform="translate(1145 154) scale(.74)"/>
+    <path d="M74 74l15 12 -15 12m24 0h22" stroke="#61e6ed" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="Inter,Segoe UI,Arial,Helvetica,sans-serif">
+      <text x="68" y="179" fill="#f5f9ff" font-size="68" font-weight="700" letter-spacing="-2.4">Kelvin Herdian</text>
+      <text x="72" y="235" fill="#b4cff9" font-weight="500" font-size="32" letter-spacing=".5">DevOps Engineer</text>
+    </g>
+  </g>
+</svg>
