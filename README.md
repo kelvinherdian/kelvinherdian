@@ -1,15 +1,15 @@
-<img src="./banner.svg" width="100%" alt="Kelvin Herdian, DevOps Engineer">
+<img src="./banner.svg" width="100%" alt="Kelvin Herdian, DevOps Engineer. Two servers send signals that light up my initials.">
 
-I build PHP applications and manage the Linux servers they run on. My recent work includes ERP modules that help HR teams track attendance and process payroll.
+[Projects](https://kelvinherdian.github.io/#portfolio) · [Experience](https://kelvinherdian.github.io/#resume) · [Get in touch](https://kelvinherdian.github.io/#contact)
 
-## From code to production
+I build PHP applications with Laravel and MySQL and run the Linux servers behind them. My recent projects include ERP modules that help HR teams track attendance and process payroll.
 
-- **Application development** · I build internal tools with Laravel and MySQL.
-- **Deployment** · I package applications with Docker and automate releases with GitHub Actions and GitLab CI.
-- **Operations** · I configure web servers with Nginx and Apache, then monitor system health with Prometheus and Grafana.
+### What happens after I push code?
 
-## Public service projects
+I use GitHub Actions and GitLab CI to automate releases, package applications with Docker, and configure Nginx or Apache to serve them. Once a release is live, I use Prometheus and Grafana to keep an eye on the servers.
 
-At BNPB, I helped maintain web applications that give the public access to government information. My [project gallery](https://kelvinherdian.github.io/#portfolio) includes the JDIH legal documentation portal and the PPID public information site.
+### Public service projects
 
-[Work experience](https://kelvinherdian.github.io/#resume) · [Portfolio source](https://github.com/kelvinherdian/kelvinherdian.github.io) · [Get in touch](https://kelvinherdian.github.io/#contact)
+At BNPB, I helped maintain websites that give people access to government information. My [project gallery](https://kelvinherdian.github.io/#portfolio) includes **JDIH**, where people can find legal documents, and **PPID**, where they can request public information.
+
+[View the source for my portfolio](https://github.com/kelvinherdian/kelvinherdian.github.io)

@@ -1,13 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="324" viewBox="0 0 1280 324" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="368" viewBox="0 0 1280 368" role="img" aria-labelledby="title desc" lang="en">
   <title id="title">Kelvin Herdian | DevOps Engineer</title>
-  <desc id="desc">Three stacks of blue servers connected by cyan network paths on a dark navy background.</desc>
+  <desc id="desc">Signals from two blue servers light up the initials KH above the central server.</desc>
+  <style>
+    .packet, .echo { opacity: 0 }
+    .packet { stroke-dasharray: 8 102 }
+    @media (prefers-reduced-motion: no-preference) {
+      .packet { animation: route 1.75s .15s linear both }
+      .reply { animation-delay: 2.65s; animation-duration: 1.85s; animation-direction: reverse }
+      .projection { animation: project 2.75s ease-out both }
+      .echo { animation: ripple 1.45s 1.8s ease-out both }
+      .cursor { animation: acknowledge .65s 3.1s ease-in-out 2 }
+    }
+    @keyframes route {
+      0% { stroke-dashoffset: 8; opacity: 0 }
+      7%, 94% { opacity: 1 }
+      100% { stroke-dashoffset: -100; opacity: 0 }
+    }
+    @keyframes project {
+      0%, 58% { opacity: .27; transform: translateY(12px) }
+      78% { opacity: 1; transform: translateY(-3px) }
+      100% { opacity: 1; transform: translateY(0) }
+    }
+    @keyframes ripple {
+      from { opacity: .94; transform: scale(.68) }
+      to { opacity: 0; transform: scale(2.5) }
+    }
+    @keyframes acknowledge { 50% { opacity: .2 } }
+  </style>
   <defs>
     <linearGradient id="night" x2="1" y2=".4">
-      <stop stop-color="#070f25"/><stop offset=".55" stop-color="#0b1b3a"/><stop offset="1" stop-color="#0a1633"/>
+      <stop stop-color="#060f23"/><stop offset=".54" stop-color="#0b1c3c"/><stop offset="1" stop-color="#071329"/>
     </linearGradient>
     <radialGradient id="glow">
-      <stop stop-color="#2148a2" stop-opacity=".75"/><stop offset="1" stop-color="#152e69" stop-opacity="0"/>
+      <stop stop-color="#1866db" stop-opacity=".6"/><stop offset="1" stop-color="#173c9c" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#6bffff" stop-opacity=".76"/><stop offset=".4" stop-color="#49e7fe" stop-opacity=".22"/><stop offset="1" stop-color="#189fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="letters" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="white"/><stop offset=".65" stop-color="#abfdff"/><stop offset="1" stop-color="#54e7fe"/>
+    </linearGradient>
+    <filter id="bloom" x="-65%" y="-95%" width="230%" height="290%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
     <linearGradient id="top" x1="0" y1="0" x2="1" y2=".8">
       <stop stop-color="#4276d3"/><stop offset="1" stop-color="#1a326c"/>
     </linearGradient>
@@ -24,7 +59,7 @@
       <path d="M0 0L92 46M0 46L92 0" fill="none" stroke="#81abff" stroke-opacity=".11"/>
       <circle cx="46" cy="23" r="1.5" fill="#8cbdff" opacity=".34"/>
     </pattern>
-    <clipPath id="frame"><rect width="1280" height="324" rx="22"/></clipPath>
+    <clipPath id="frame"><rect width="1280" height="368" rx="24"/></clipPath>
     <g id="node">
       <circle r="10" fill="#44e6ff" fill-opacity=".12"/>
       <circle r="4.5" fill="#0c2347" stroke="#5edbea" stroke-width="1.6"/>
@@ -48,30 +83,69 @@
     <g id="satellite">
       <use xlink:href="#rack" y="32"/><use xlink:href="#rack"/><use xlink:href="#lid"/>
     </g>
+    <path id="route" pathLength="100" d="M-376 169L-302 206L-216 163V263L-114 314L-57 285L0 314V275"/>
+    <path id="initials" fill="url(#letters)" d="M-44 53H-34V73L-16 53H-3L-25 76L-2 101H-16L-34 80V101H-44Z M5 53H15V72H34V53H44V101H34V82H15V101H5Z"/>
+    <g id="branch">
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-378 147L-300 186L-241 157V110L-325 68M-182 0L-254 36L-113 106V169L0 226M-374 297L-297 258L-127 343L-59 309L-4 337V369" stroke="#3464b1" stroke-width="1.5"/>
+        <path d="M-199 212L-125 175L-40 218M-153 370L-321 286L-370 311" stroke="#467de4" stroke-width="2"/>
+        <use xlink:href="#route" stroke="#0a244e" stroke-width="11"/>
+        <use xlink:href="#route" stroke="url(#signal)" stroke-width="3"/>
+      </g>
+      <use xlink:href="#node" x="-302" y="206"/>
+      <use xlink:href="#node" x="-114" y="314"/>
+      <use xlink:href="#node" x="-325" y="68"/>
+      <use xlink:href="#node" x="-113" y="106"/>
+    </g>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1280" height="324" fill="url(#night)"/>
-    <ellipse cx="970" cy="162" rx="420" ry="300" fill="url(#glow)"/>
-    <path d="M566 0H1280V324H566L734 240L576 161L730 82Z" fill="url(#mesh)"/>
-    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M621 84L763 155M680 70L846 153M792 -5L970 84L1150 -6M1300 58L1102 157M1278 242L1158 302L1078 262L934 334M607 270L782 182" stroke="#3459a2" stroke-width="1.5"/>
-      <path d="M606 210L708 261L836 197L950 254L1066 196L1196 261L1308 205M753 198L950 99L1149 198M950 190V254L812 323M950 254L1096 327" stroke="#1f5799" stroke-width="8" opacity=".52"/>
-      <path d="M606 210L708 261L836 197L950 254L1066 196L1196 261L1308 205M753 198L950 99L1149 198M950 190V254L812 323M950 254L1096 327" stroke="url(#signal)" stroke-width="2.5"/>
-      <path d="M755 190L874 249L736 318M1148 185L1020 249L1154 316" stroke="#577fe0" stroke-width="1.7"/>
+    <rect width="1280" height="368" fill="url(#night)"/>
+    <ellipse cx="968" cy="180" rx="430" ry="300" fill="url(#glow)"/>
+    <path d="M634 0H1280V368H542L752 263L603 188L765 107Z" fill="url(#mesh)"/>
+    <g transform="translate(968 0)">
+      <use xlink:href="#branch"/>
+      <use xlink:href="#branch" transform="scale(-1 1)"/>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <use xlink:href="#route" class="packet" stroke="#66ffff" stroke-width="10" stroke-opacity=".32"/>
+        <use xlink:href="#route" class="packet" stroke="#edffff" stroke-width="4"/>
+        <use xlink:href="#route" class="packet reply" stroke="#66ffff" stroke-width="10" stroke-opacity=".32"/>
+        <use xlink:href="#route" class="packet reply" stroke="#edffff" stroke-width="4"/>
+        <g transform="scale(-1 1)">
+          <use xlink:href="#route" class="packet" stroke="#66ffff" stroke-width="10" stroke-opacity=".32"/>
+          <use xlink:href="#route" class="packet" stroke="#edffff" stroke-width="4"/>
+          <use xlink:href="#route" class="packet reply" stroke="#66ffff" stroke-width="10" stroke-opacity=".32"/>
+          <use xlink:href="#route" class="packet reply" stroke="#edffff" stroke-width="4"/>
+        </g>
+      </g>
+      <use xlink:href="#satellite" transform="translate(-216 186) scale(.72)"/>
+      <use xlink:href="#satellite" transform="translate(216 186) scale(.72)"/>
+      <use xlink:href="#node" y="314"/>
+      <g transform="translate(0 154)">
+        <use xlink:href="#rack" y="64"/>
+        <use xlink:href="#rack" y="32"/>
+        <use xlink:href="#rack"/>
+        <use xlink:href="#lid"/>
+        <ellipse class="echo" rx="47" ry="21" fill="none" stroke="#89ffff" stroke-width="2"/>
+        <ellipse rx="41" ry="12" fill="#5affff" filter="url(#bloom)" opacity=".58"/>
+      </g>
+      <g class="projection">
+        <path d="M-22 154L-89 20H89L22 154Q0 168 -22 154" fill="url(#beam)"/>
+        <path d="M-17 155L-61 34M17 155L61 34M-.1 155L.1 4" fill="none" stroke="url(#beam)" stroke-width="2"/>
+        <path d="M-59 64L-73 77L-59 90M59 64L73 77L59 90" stroke="#73edff" stroke-width="5" fill="none"/>
+        <use xlink:href="#initials" filter="url(#bloom)" opacity=".78"/>
+        <use xlink:href="#initials"/>
+      </g>
     </g>
-    <use xlink:href="#node" x="606" y="210"/><use xlink:href="#node" x="708" y="261"/>
-    <use xlink:href="#node" x="950" y="254"/><use xlink:href="#node" x="1196" y="261"/>
-    <use xlink:href="#node" x="680" y="70"/><use xlink:href="#node" x="1220" y="98"/>
-    <g transform="translate(950 84)">
-      <use xlink:href="#rack" y="64"/><use xlink:href="#rack" y="32"/>
-      <use xlink:href="#rack"/><use xlink:href="#lid"/>
+    <g fill="#80f5ff">
+      <circle cx="910" cy="116" r="2"/><circle cx="1022" cy="33" r="2"/>
+      <circle cx="920" cy="37" r="1.7"/><circle cx="999" cy="121" r="1.4"/>
+      <circle cx="1048" cy="109" r="1.8"/><circle cx="872" cy="53" r="1.4"/>
     </g>
-    <use xlink:href="#satellite" transform="translate(755 154) scale(.74)"/>
-    <use xlink:href="#satellite" transform="translate(1145 154) scale(.74)"/>
-    <path d="M74 74l15 12 -15 12m24 0h22" stroke="#61e6ed" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <g font-family="Inter,Segoe UI,Arial,Helvetica,sans-serif">
-      <text x="68" y="179" fill="#f5f9ff" font-size="68" font-weight="700" letter-spacing="-2.4">Kelvin Herdian</text>
-      <text x="72" y="235" fill="#b4cff9" font-weight="500" font-size="32" letter-spacing=".5">DevOps Engineer</text>
+    <text x="54" y="181" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="700" font-size="76" letter-spacing="-3" fill="#f5f9ff">Kelvin Herdian</text>
+    <g stroke="#63f1ff" stroke-width="4.5" stroke-linecap="round" fill="none">
+      <path d="M62 219L75 230L62 241"/>
+      <path class="cursor" d="M82 242H100"/>
     </g>
+    <text x="122" y="243" font-family="Consolas,Menlo,monospace" font-size="38" fill="#aeeaff">DevOps Engineer</text>
   </g>
 </svg>
