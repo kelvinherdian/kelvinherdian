@@ -19,7 +19,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./desk-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./desk-light.svg">
-    <img src="./desk-dark.svg" width="100%" alt="What Kelvin does and the tools on his desk: internal apps, SAP microservices, PHP, Laravel, CodeIgniter, MySQL, SQL Server, Grafana, Linux, Windows Server, Active Directory, and networking.">
+    <img src="./desk-dark.svg" width="100%" alt="What Kelvin does and the tools on his desk: internal apps, SAP microservices, Laravel, Flutter, Vue.js, Tailwind CSS, PHP, JavaScript, TypeScript, Dart, Python, Linux, Windows Server, Active Directory, MySQL, SQLite, Vite, and Git.">
   </picture>
 </p>
 
