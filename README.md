@@ -9,8 +9,17 @@
 </p>
 
 <p align="center">
-  I build web apps and look after the Linux servers they run on.<br>
-  My work ranges from payroll tools for HR teams to websites where people can find public records.
+  IT Systems &amp; Applications Engineer with 6+ years of hands-on experience across applications, servers, and day-to-day IT operations.<br>
+  Currently at <strong>PT Sari Sarana Kimiatama</strong>, building internal apps, maintaining SAP microservices, managing servers, and supporting daily IT needs.
+</p>
+
+<p align="center">
+  <strong>Focus &amp; Stack:</strong> Internal Apps &amp; Microservices · SAP Maintenance &amp; Integration · Linux &amp; Windows Server · Active Directory · Networking (TCP/IP, DNS, DHCP) · Grafana · PHP (Laravel, CodeIgniter) · MySQL &amp; SQL Server · Git
+</p>
+
+<p align="center">
+  <strong>Background:</strong> Previously IT Staff at BNPB (Satgas COVID-19 &amp; PMK IT Team, BPBD Tech Trainer), PT Bintang Inovasi Teknologi, and PT Global Niaga Internusa.<br>
+  Certified in Palo Alto Firewall Security, VM Deployment, HPE Nimble Storage, Oracle PL/SQL, and EC-Council CSCU.
 </p>
 
 <p align="center">
