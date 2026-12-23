@@ -15,26 +15,13 @@
 
 <br>
 
-<table>
-  <tr>
-    <td valign="top" width="52%">
-      <h3>What I do</h3>
-      <p>
-        Mostly living at the intersection of software and infrastructure. I build internal applications, maintain SAP microservices and integrations, keep Linux and Windows servers healthy, and take care of the day-to-day IT work that keeps teams moving.
-      </p>
-    </td>
-    <td valign="top" width="48%">
-      <h3>On my desk</h3>
-      <p>
-        <code>Internal Apps</code> <code>SAP Microservices</code><br>
-        <code>PHP</code> <code>Laravel</code> <code>CodeIgniter</code> <code>Git</code><br>
-        <code>MySQL</code> <code>SQL Server</code> <code>Grafana</code><br>
-        <code>Linux</code> <code>Windows Server</code> <code>Active Directory</code><br>
-        <code>TCP/IP</code> <code>DNS</code> <code>DHCP</code>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./desk-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./desk-light.svg">
+    <img src="./desk-dark.svg" width="100%" alt="What Kelvin does and the tools on his desk: internal apps, SAP microservices, PHP, Laravel, CodeIgniter, MySQL, SQL Server, Grafana, Linux, Windows Server, Active Directory, and networking.">
+  </picture>
+</p>
 
 <p align="center">
   <sub>Certified in Palo Alto Firewall Security · VM Deployment · HPE Nimble Storage · Oracle PL/SQL · EC-Council CSCU</sub>
