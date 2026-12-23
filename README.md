@@ -10,7 +10,7 @@
 
 <p align="center">
   IT Systems &amp; Applications Engineer with 6+ years of hands-on experience across applications, servers, and day-to-day IT operations.<br>
-  Currently at <strong>PT Sari Sarana Kimiatama</strong>, building internal apps, maintaining SAP microservices, managing servers, and supporting daily IT needs.
+  Currently building internal apps, maintaining SAP microservices, managing servers, and supporting daily IT needs.
 </p>
 
 <p align="center">
@@ -18,8 +18,7 @@
 </p>
 
 <p align="center">
-  <strong>Background:</strong> Previously IT Staff at BNPB (Satgas COVID-19 &amp; PMK IT Team, BPBD Tech Trainer), PT Bintang Inovasi Teknologi, and PT Global Niaga Internusa.<br>
-  Certified in Palo Alto Firewall Security, VM Deployment, HPE Nimble Storage, Oracle PL/SQL, and EC-Council CSCU.
+  <strong>Certifications:</strong> Palo Alto Firewall Security · VM Deployment · HPE Nimble Storage · Oracle PL/SQL · EC-Council CSCU
 </p>
 
 <p align="center">
